@@ -1,0 +1,20 @@
+{
+  "name": "creator-compliance-kit",
+  "displayName": "Creator Compliance Kit",
+  "version": "0.1.0",
+  "description": "Find media you may use commercially, with credit lines written for you, and check Etsy listings against Etsy's October 2026 AI and photo rules. Runs two paid Apify tools through the Apify MCP server.",
+  "author": {
+    "name": "pocketcrew"
+  },
+  "keywords": [
+    "etsy",
+    "licensing",
+    "creative-commons",
+    "stock-media",
+    "compliance",
+    "apify"
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://apify.com/privacy-policy"
+}
